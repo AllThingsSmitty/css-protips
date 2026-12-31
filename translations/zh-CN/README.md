@@ -276,7 +276,7 @@ li:nth-child(-n + 3) {
 ```css
 /* 选择除前3个之外的所有项目，并显示它们 */
 li:not(:nth-child(-n + 3)) {
-  display: none;
+  display: block;
 }
 ```
 
