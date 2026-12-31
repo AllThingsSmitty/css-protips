@@ -277,7 +277,7 @@ li:nth-child(-n + 3) {
 ```css
 /* 選擇除了前 3 個之外的所有項目，並顯示出來 */
 li:not(:nth-child(-n + 3)) {
-  display: none;
+  display: block;
 }
 ```
 
